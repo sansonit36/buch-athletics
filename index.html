@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buch Athletics · Multan</title>
+<meta name="description" content="Multan's largest training club. 120,000 sq ft of gym, pool, combat and courts at Buch Executive Villas, Bosan Road.">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/v3/h1.webp" media="(min-width:700px)">
+<link rel="preload" as="image" href="assets/v3/h1m.webp" media="(max-width:699px)">
+<style>
+:root{--bg:#0a0a0a;--bg2:#111110;--fg:#f2f1ed;--mut:#9b9993;--dim:#6a6863;--line:rgba(255,255,255,.12);--line2:rgba(255,255,255,.22);--y:#e3e01c;--ink:#0a0a0a;--pad:clamp(20px,4.2vw,64px);--bar:40px}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--fg);font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+::selection{background:var(--y);color:var(--ink)}
+.in{padding-left:var(--pad);padding-right:var(--pad)}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.h1{font-size:clamp(44px,6.4vw,104px);font-weight:400;letter-spacing:-.045em;line-height:.96}
+.h2{font-size:clamp(34px,4.4vw,68px);font-weight:400;letter-spacing:-.04em;line-height:1}
+.h3{font-size:clamp(22px,1.9vw,28px);font-weight:400;letter-spacing:-.025em;line-height:1.15}
+.lede{font-size:clamp(16px,1.25vw,19px);color:#c4c2bb;line-height:1.5;max-width:40ch}
+.num{font-variant-numeric:tabular-nums}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:52px;padding:0 26px;border-radius:999px;font-size:14px;font-weight:500;letter-spacing:.01em;white-space:nowrap;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn svg{width:14px;height:14px;transition:transform .25s}
+.btn:hover svg{transform:translateX(3px)}
+.btn-y{background:var(--y);color:var(--ink)}
+.btn-y:hover{background:#f1ee45}
+.btn-w{background:var(--fg);color:var(--ink)}
+.btn-w:hover{background:#fff}
+.btn-g{border:1px solid var(--line2)}
+.btn-g:hover{border-color:var(--fg)}
+.btn-s{height:42px;padding:0 20px;font-size:13px}
+.tlink{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;border-bottom:1px solid var(--line2);padding-bottom:4px;transition:border-color .25s}
+.tlink:hover{border-color:var(--fg)}
+
+/* offer bar */
+.obar{position:relative;z-index:31;height:var(--bar);background:var(--y);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:18px;font-size:13px;font-weight:500;padding:0 var(--pad)}
+.obar b{font-weight:600}
+.obar .cd{font-variant-numeric:tabular-nums;font-weight:600}
+.obar a{border-bottom:1px solid rgba(10,10,10,.5);font-weight:600}
+.obar .sep{opacity:.4}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;height:76px;margin-bottom:-76px;display:flex;align-items:center;gap:40px;transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(10,10,10,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{height:24px;width:auto;color:var(--y)}
+.logo span{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:13px;font-weight:500;letter-spacing:.02em;margin-right:auto}
+.nav ul a{color:#cfcdc6;transition:color .2s}
+.nav ul a:hover{color:#fff}
+.nav .tel{font-size:13px;font-weight:500;color:#cfcdc6}
+.burger{display:none;width:42px;height:42px;align-items:center;justify-content:center;margin-left:4px}
+
+/* hero */
+.hero{position:relative;height:calc(100svh - var(--bar));min-height:640px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.slides,.slide{position:absolute;inset:0}
+.slide{opacity:0;transition:opacity 1.4s ease}
+.slide.on{opacity:1}
+.slide img{transform:scale(1.1)}
+.slide.on img{animation:kb 9s ease-out forwards}
+@keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.6) 0%,rgba(10,10,10,.2) 42%,rgba(10,10,10,0) 100%),linear-gradient(180deg,rgba(10,10,10,.45) 0%,rgba(10,10,10,0) 26%,rgba(10,10,10,.3) 68%,rgba(10,10,10,.85) 100%)}
+.hero-main{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;padding-bottom:clamp(28px,4vw,48px)}
+.hero h1{margin:22px 0 22px;max-width:11ch}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.sidx{display:flex;flex-direction:column;gap:14px;min-width:190px}
+.sidx button{display:grid;grid-template-columns:26px 1fr;align-items:center;gap:8px;text-align:left;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.5);transition:color .3s}
+.sidx button.on{color:#fff}
+.sidx i{grid-column:1/-1;height:1px;background:rgba(255,255,255,.2);position:relative;overflow:hidden}
+.sidx i:after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+.sidx button.on i:after{animation:prog 6.5s linear forwards}
+@keyframes prog{to{transform:scaleX(1)}}
+
+/* enquiry dock */
+.dock{position:relative;z-index:2;display:grid;grid-template-columns:auto 1fr 1fr 1.1fr auto;align-items:end;gap:26px;padding-top:18px;padding-bottom:20px;background:rgba(10,10,10,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line)}
+.dock .t{font-size:15px;font-weight:500;line-height:1.2;padding-bottom:10px}
+.dock .t small{display:block;font-size:12px;color:var(--mut);font-weight:400;margin-top:3px}
+.f{display:block}
+.f span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+.f input,.f select{width:100%;height:40px;background:transparent;border:0;border-bottom:1px solid var(--line2);border-radius:0;font-size:16px;outline:0;transition:border-color .2s;appearance:none;-webkit-appearance:none}
+.f select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23f2f1ed' stroke-width='1.5'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 2px center}
+.f select option{color:#111}
+.f input::placeholder{color:#6f6d68}
+.f input:focus,.f select:focus{border-color:var(--y)}
+.f textarea{width:100%;min-height:74px;padding:10px 0;background:transparent;border:0;border-bottom:1px solid var(--line2);border-radius:0;font-size:16px;line-height:1.4;outline:0;resize:vertical;font-family:inherit;color:inherit}
+.f textarea::placeholder{color:#6f6d68}
+.f textarea:focus{border-color:var(--y)}
+.f span i{font-style:normal;color:var(--dim);letter-spacing:0;text-transform:none;margin-left:6px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.f.err input{border-color:#ff6b57}
+.f em{display:none;font-style:normal;font-size:12px;color:#ff8d7c;margin-top:5px}
+.f.err em{display:block}
+
+/* sections */
+.sec{padding-block:clamp(96px,11vw,170px)}
+.sec-top{display:grid;grid-template-columns:1fr 2.2fr;gap:24px;align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+.sec-top .right{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.rule{border-top:1px solid var(--line)}
+
+/* intro */
+.intro .big{font-size:clamp(26px,3.1vw,48px);font-weight:400;letter-spacing:-.035em;line-height:1.12;max-width:24ch}
+.intro .big span{color:var(--dim)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(64px,8vw,120px)}
+.stats div{padding:24px 20px 0 0;border-top:1px solid var(--line)}
+.stats b{display:block;font-size:clamp(38px,4.6vw,76px);font-weight:300;letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.stats b small{font-size:.26em;font-weight:400;letter-spacing:0;color:var(--mut);margin-left:8px}
+.stats span{display:block;margin-top:12px;font-size:13px;color:var(--mut)}
+
+/* spaces */
+.spaces{padding:clamp(96px,11vw,170px) 0 0;overflow:hidden}
+.track{display:flex;gap:16px;padding:0 var(--pad);will-change:transform}
+.space{flex:0 0 clamp(270px,27vw,420px)}
+.space .ph{aspect-ratio:4/5;overflow:hidden;background:var(--bg2)}
+.space img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.space:hover img{transform:scale(1.05)}
+.space .meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px}
+.space .meta small{font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.space p{font-size:14px;color:var(--mut);margin-top:4px}
+.spaces .native{overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);scrollbar-width:none}
+.spaces .native::-webkit-scrollbar{display:none}
+.spaces .native .space{scroll-snap-align:start}
+.spaces .pad{height:clamp(96px,11vw,170px)}
+
+/* first visit */
+.fv{display:grid;grid-template-columns:.82fr 1fr;gap:clamp(28px,7vw,120px);align-items:center}
+.fv-img{aspect-ratio:4/5;overflow:hidden;background:var(--bg2)}
+.fv-img img{object-position:50% 30%}
+.fv h2{margin-top:18px}
+.fv ol{list-style:none;margin:clamp(28px,3.4vw,48px) 0 clamp(28px,3vw,40px);border-top:1px solid var(--line)}
+.fv li{display:grid;grid-template-columns:56px 1fr;padding:22px 0;border-bottom:1px solid var(--line)}
+.fv li b{font-size:13px;font-weight:500;color:var(--y);padding-top:6px;font-variant-numeric:tabular-nums}
+.fv li p{color:var(--mut);margin-top:6px;font-size:15px;max-width:44ch}
+
+/* programs */
+.progs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.prog{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--bg2);display:block;text-align:left;width:100%}
+.prog img{position:absolute;inset:0;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.prog:hover img{transform:scale(1.05)}
+.prog:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.2) 55%,rgba(0,0,0,.82) 100%)}
+.prog .top,.prog .bot{position:absolute;left:22px;right:22px;z-index:2}
+.prog .top{top:20px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+.prog .bot{bottom:20px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.prog .bot p{font-size:14px;color:#cfcdc6;margin-top:4px}
+.prog .go{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;transition:background .25s,color .25s,border-color .25s}
+.prog:hover .go{background:var(--y);color:var(--ink);border-color:var(--y)}
+.prog .go svg{width:14px;height:14px}
+
+/* membership */
+.mem{position:relative;isolation:isolate}
+.mem .bgi{position:absolute;inset:0;z-index:-1;opacity:.22}
+.mem .bgi:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0%,rgba(10,10,10,.3) 40%,var(--bg) 100%)}
+.plans{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.plan{border:1px solid var(--line);background:rgba(14,14,13,.78);backdrop-filter:blur(6px);padding:clamp(24px,3vw,44px);display:flex;flex-direction:column}
+.plan.hot{border-color:rgba(227,224,28,.55)}
+.plan .phd{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.plan .cdn{font-size:13px;color:var(--y);font-variant-numeric:tabular-nums;font-weight:500}
+.plan h3{font-size:clamp(34px,4vw,64px);font-weight:400;letter-spacing:-.045em;line-height:.98;margin:26px 0 28px}
+.plan h3 small{font-size:.32em;letter-spacing:0;color:var(--mut);margin-left:6px}
+.plan dl{border-top:1px solid var(--line);margin-bottom:32px}
+.plan dl div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.plan dt{color:var(--mut)}
+.plan dd{font-weight:500;text-align:right;white-space:nowrap}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.mem .note{margin-top:28px;color:var(--mut);font-size:14px}
+.plans.solo{grid-template-columns:1fr}
+
+/* coaches */
+.teamimg{position:relative;aspect-ratio:16/7.4;overflow:hidden}
+.teamimg img{object-position:center 26%}
+.marq{overflow:hidden;margin-top:16px}
+.marq .row{display:flex;gap:16px;width:max-content;animation:mq 60s linear infinite}
+.marq:hover .row{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.marq figure{flex:0 0 clamp(150px,13vw,200px);aspect-ratio:4/5;overflow:hidden;background:var(--bg2)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 2.2fr;gap:24px}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:clamp(18px,1.5vw,22px);letter-spacing:-.02em}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary i{flex:none;width:14px;height:14px;position:relative}
+.qa summary i:before,.qa summary i:after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--fg);transition:transform .3s}
+.qa summary i:after{transform:rotate(90deg)}
+.qa details[open] summary i:after{transform:rotate(0)}
+.qa p{color:var(--mut);padding:0 40px 24px 0;max-width:60ch}
+.qa p a{color:var(--fg);border-bottom:1px solid var(--line2)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:start}
+.visit .ph{aspect-ratio:16/10;overflow:hidden;margin-bottom:28px}
+.addr{font-size:clamp(20px,1.7vw,26px);letter-spacing:-.02em;line-height:1.3;max-width:24ch}
+.ostat{display:flex;align-items:center;gap:10px;font-size:14px;margin:26px 0 12px}
+.ostat i{width:8px;height:8px;border-radius:50%;background:var(--dim)}
+.ostat i.on{background:#35c56f}
+.visit>.card{position:sticky;top:104px}
+.hours{border-top:1px solid var(--line);font-size:15px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);color:var(--mut)}
+.hours div.today{color:var(--fg)}
+.hours div span:last-child{font-variant-numeric:tabular-nums}
+.vb{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+
+/* form card + modal */
+.card{border:1px solid var(--line);background:var(--bg2);padding:clamp(24px,3vw,44px)}
+.card h3{font-size:clamp(28px,2.6vw,40px);font-weight:400;letter-spacing:-.035em;line-height:1.05}
+.card .sub{color:var(--mut);margin-top:8px;font-size:15px}
+.prog-bar{display:flex;align-items:center;gap:12px;margin:26px 0 22px;font-size:12px;color:var(--mut)}
+.prog-bar .bar{flex:1;height:2px;background:var(--line);position:relative}
+.prog-bar .bar i{position:absolute;inset:0;background:var(--y);transform-origin:left;transform:scaleX(.5);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.fq{font-size:15px;margin:22px 0 12px}
+.fq:first-of-type{margin-top:0}
+.fq i{font-style:normal;color:var(--dim);margin-left:6px;font-size:13px}
+.ferr{color:#ff8d7c;font-size:14px;margin-top:14px}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--line2);font-size:14px;transition:background .2s,color .2s,border-color .2s}
+.chips button:hover{border-color:var(--fg)}
+.chips button[aria-pressed=true]{background:var(--fg);color:var(--ink);border-color:var(--fg)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:24px}
+.factions{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:28px;flex-wrap:wrap}
+.factions .back{font-size:14px;color:var(--mut)}
+.fine{font-size:12px;color:var(--dim);margin-top:16px}
+.done{text-align:left}
+.done .tick{width:48px;height:48px;border-radius:50%;background:var(--y);color:var(--ink);display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+[hidden]{display:none!important}
+.modal{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.72);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s}
+.modal.open{opacity:1;pointer-events:auto}
+.modal .card{width:min(600px,100%);max-height:calc(100svh - 40px);overflow:auto;position:relative;transform:translateY(16px);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.modal.open .card{transform:none}
+.modal .x{position:absolute;top:16px;right:16px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid var(--line)}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:clamp(56px,7vw,96px) 0 32px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.fgrid h4{font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+.fgrid p,.fgrid a{display:block;font-size:15px;color:#cfcdc6;line-height:1.7}
+.fgrid a:hover{color:#fff}
+.fbot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:clamp(48px,6vw,80px);font-size:13px;color:var(--dim)}
+
+/* mobile menu + sticky bar */
+.menu{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;padding:96px var(--pad) 28px;opacity:0;pointer-events:none;transition:opacity .3s}
+.menu.open{opacity:1;pointer-events:auto}
+.menu a.big{font-size:40px;letter-spacing:-.04em;padding:8px 0;border-bottom:1px solid var(--line)}
+.menu .x{position:absolute;top:20px;right:var(--pad);width:42px;height:42px;display:flex;align-items:center;justify-content:center}
+.menu .foot{margin-top:auto;display:flex;gap:10px}
+.mbar{display:none}
+
+@media (max-width:1080px){
+  .nav ul,.nav .tel{display:none}
+  .nav{gap:12px}
+  .logo{margin-right:auto}
+  .burger{display:flex}
+  .dock{display:none}
+  .sidx{display:none}
+  .plans,.visit,.faq,.fv{grid-template-columns:1fr}
+  .fv-img{aspect-ratio:16/11}
+  .visit>.card{position:static}
+  .sec-top{grid-template-columns:1fr}
+  .progs{grid-template-columns:1fr 1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  :root{--bar:36px}
+  .obar{font-size:12px;gap:10px}
+  .obar .long,.obar .sep{display:none}
+  .nav{height:64px;margin-bottom:-64px}
+  .nav .btn{display:none}
+  .hero{min-height:560px}
+  .hero .shade{background:linear-gradient(180deg,rgba(10,10,10,.55) 0%,rgba(10,10,10,0) 26%,rgba(10,10,10,.55) 52%,rgba(10,10,10,.96) 100%)}
+  .hero-main{padding-bottom:30px}
+  .hero .ctas .btn{flex:1}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div{padding-bottom:28px}
+  .progs{grid-template-columns:1fr}
+  .prog{aspect-ratio:4/4.4}
+  .teamimg{aspect-ratio:4/3.3}
+  .frow{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .qa p{padding-right:0}
+  .plan .btn,.factions .btn,.vb .btn{width:100%}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+  .mbar.show{transform:none}
+  .mbar .btn{flex:1;height:48px}
+  .mbar .ic{flex:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center}
+  footer{padding-bottom:110px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.slide img{transform:none}}
+</style>
+</head>
+<body>
+
+<div class="obar" id="obar">
+  <span><b>9th Anniversary Offer</b><span class="long"> · Pay 8 months, train 12</span></span>
+  <span class="sep">|</span>
+  <span>Ends in <span class="cd" data-cd>–</span></span>
+  <a href="#" data-book="9th Anniversary Offer">Claim offer</a>
+</div>
+
+<header class="nav in" id="nav">
+  <a class="logo" href="#top" aria-label="Buch Athletics"><svg viewBox="19.0 12.7 133.6 90.6" aria-hidden="true"><use href="#mark"/></svg><span>Buch Athletics</span></a>
+  <ul>
+    <li><a href="#spaces">Spaces</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#membership">Membership</a></li>
+    <li><a href="#coaches">Coaches</a></li>
+    <li><a href="#visit">Visit</a></li>
+  </ul>
+  <a class="tel" href="tel:+923152845383">0315 2845383</a>
+  <a class="btn btn-y btn-s" href="#" data-book>Book a visit</a>
+  <button class="burger" id="burger" aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9h18M3 15h18"/></svg></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <button class="x" id="menuX" aria-label="Close menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <a class="big" href="#spaces">Spaces</a><a class="big" href="#programs">Programs</a><a class="big" href="#membership">Membership</a><a class="big" href="#coaches">Coaches</a><a class="big" href="#visit">Visit</a>
+  <div class="foot"><a class="btn btn-y" href="#" data-book style="flex:1">Book a visit</a><a class="btn btn-g" href="tel:+923152845383">Call</a></div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="slides" id="slides"></div>
+  <div class="shade"></div>
+  <div class="hero-main in">
+    <div>
+      <p class="eyebrow" data-a>Buch Executive Villas · Bosan Road, Multan</p>
+      <h1 class="h1" data-a>Multan's largest training club.</h1>
+      <p class="lede" data-a>120,000 sq ft of gym, pool, combat and courts. One membership covers all of it.</p>
+      <div class="ctas" data-a>
+        <a class="btn btn-y" href="#" data-book>Book a visit <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+        <a class="btn btn-g" href="#membership">Membership offers</a>
+      </div>
+    </div>
+    <div class="sidx" id="sidx" aria-label="Photos"></div>
+  </div>
+  <form class="dock in" id="dock" novalidate>
+    <p class="t">Book your visit<small>We call you back the same day.</small></p>
+    <label class="f"><span>Name</span><input name="name" autocomplete="name" placeholder="Your name"><em>Please enter your name</em></label>
+    <label class="f"><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="03XX XXXXXXX"><em>Enter a valid mobile number</em></label>
+    <label class="f"><span>Interested in</span><select name="interest"></select></label>
+    <button class="btn btn-w" type="submit">Request a call back</button>
+  </form>
+</section>
+
+<!-- INTRO -->
+<section class="sec intro in">
+  <div class="sec-top" style="align-items:start;margin-bottom:0">
+    <p class="eyebrow" style="padding-top:12px">The club</p>
+    <p class="big" data-a>Nine years ago Buch Athletics opened as a 4,500 sq ft gym. <span>Today it is a 120,000 sq ft training club with a pool, a combat zone, courts and a full coaching team, all under one roof.</span></p>
+  </div>
+  <div class="stats">
+    <div data-a><b class="num">120,000<small>sq ft</small></b><span>Under one roof</span></div>
+    <div data-a><b class="num">9<small>years</small></b><span>Training Multan</span></div>
+    <div data-a><b class="num">9<small>spaces</small></b><span>Gym, pool, combat, courts and recovery</span></div>
+    <div data-a><b class="num">17<small>hours</small></b><span>Open 7 AM to midnight, Monday to Saturday</span></div>
+  </div>
+</section>
+
+<!-- SPACES -->
+<section class="spaces" id="spaces">
+  <div class="pin">
+    <div class="in sec-top">
+      <p class="eyebrow">Spaces</p>
+      <div class="right"><h2 class="h2" data-a>Nine ways to train,<br>in one building.</h2><p class="eyebrow" id="hint">Scroll →</p></div>
+    </div>
+    <div class="native" id="native"><div class="track" id="track"></div></div>
+  </div>
+  <div class="pad"></div>
+</section>
+
+<!-- FIRST VISIT -->
+<section class="sec in" style="padding-top:0">
+  <div class="fv">
+    <div class="fv-img" data-a><img src="assets/v3/h2m.webp" alt="A Buch Athletics coach guiding a member" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">Your first visit</p>
+      <h2 class="h2" data-a>See it before<br>you decide.</h2>
+      <ol>
+        <li data-a><b>01</b><div><h3 class="h3">Tell us what you want</h3><p>Fill the short form or message us on WhatsApp. It takes a minute.</p></div></li>
+        <li data-a><b>02</b><div><h3 class="h3">Walk the club</h3><p>Our team shows you the floor, the pool and the courts, and answers your questions.</p></div></li>
+        <li data-a><b>03</b><div><h3 class="h3">Pick your plan</h3><p>Choose the membership or program that fits you, and start training.</p></div></li>
+      </ol>
+      <a class="btn btn-y" href="#" data-book>Book a visit <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="sec in" id="programs" style="padding-top:0">
+  <div class="sec-top">
+    <p class="eyebrow">Programs</p>
+    <div class="right"><h2 class="h2" data-a>Coached training<br>for every age.</h2><p class="lede">Tap a program to ask about timings and fees.</p></div>
+  </div>
+  <div class="progs" id="progs"></div>
+</section>
+
+<!-- MEMBERSHIP -->
+<section class="sec mem" id="membership" style="padding-top:clamp(60px,7vw,110px)">
+  <div class="bgi"><img src="assets/v3/wall.webp" alt="" loading="lazy"></div>
+  <div class="in">
+    <div class="sec-top">
+      <p class="eyebrow">Membership</p>
+      <div class="right"><h2 class="h2" data-a>Two offers,<br>running now.</h2><p class="lede">Claim one and our team will call you to set it up.</p></div>
+    </div>
+    <div class="plans" id="plans">
+      <article class="plan hot" id="anniv" data-a>
+        <div class="phd"><span class="eyebrow" style="color:var(--fg)">9th Anniversary Offer</span><span class="cdn">Ends in <span data-cd>–</span></span></div>
+        <h3>Pay 8 months.<br>Train 12.</h3>
+        <dl>
+          <div><dt>Existing members</dt><dd>4 months free</dd></div>
+          <div><dt>New members</dt><dd>4 months free</dd></div>
+          <div><dt>Registration fee, new members</dt><dd>50% off</dd></div>
+          <div><dt>Valid until</dt><dd>12 December 2026</dd></div>
+        </dl>
+        <a class="btn btn-y" href="#" data-book="9th Anniversary Offer">Claim this offer <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      </article>
+      <article class="plan" data-a>
+        <div class="phd"><span class="eyebrow" style="color:var(--fg)">Early Riser Offer</span><span class="eyebrow">Mornings</span></div>
+        <h3 class="num">PKR 14,000<small>/ month</small></h3>
+        <dl>
+          <div><dt>Access</dt><dd>7:00 – 11:59 AM</dd></div>
+          <div><dt>Registration fee</dt><dd>100% off</dd></div>
+          <div><dt>Days</dt><dd>Monday to Saturday</dd></div>
+        </dl>
+        <a class="btn btn-g" href="#" data-book="Early Riser Offer">Claim this offer <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      </article>
+    </div>
+    <p class="note">Want the regular membership prices? <a class="tlink" href="#" data-book="Gym membership">Ask for the price list</a></p>
+  </div>
+</section>
+
+<!-- COACHES -->
+<section class="sec" id="coaches" style="padding-top:clamp(60px,7vw,110px)">
+  <div class="in sec-top">
+    <p class="eyebrow">Coaches</p>
+    <div class="right"><h2 class="h2" data-a>The people<br>on the floor.</h2><p class="lede">A coaching team that knows your name and your plan.</p></div>
+  </div>
+  <div class="teamimg"><img src="assets/v3/team.webp" alt="Buch Athletics coaches on the gym floor" loading="lazy" id="teamImg"></div>
+  <div class="marq"><div class="row" id="marq"></div></div>
+</section>
+
+<!-- FAQ -->
+<section class="sec in faq" style="padding-top:0">
+  <div><p class="eyebrow" style="margin-bottom:18px">Questions</p><h2 class="h2" data-a>Before<br>you visit.</h2></div>
+  <div class="qa" id="qa"></div>
+</section>
+
+<!-- VISIT -->
+<section class="sec in" id="visit" style="padding-top:0">
+  <div class="visit">
+    <div>
+      <p class="eyebrow" style="margin-bottom:18px">Visit</p>
+      <h2 class="h2" style="margin-bottom:30px" data-a>Come see<br>the club.</h2>
+      <div class="ph"><img src="assets/v3/entrance.webp" alt="The entrance at Buch Athletics" loading="lazy"></div>
+      <p class="addr">Buch Commercial, Buch Executive Villas, Bosan Road, Multan</p>
+      <div class="ostat" id="open"><i></i><span></span></div>
+      <div class="hours" id="hours"></div>
+      <div class="vb">
+        <a class="btn btn-g" href="https://www.google.com/maps/search/?api=1&query=30.282749,71.494486" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-g" href="tel:+923152845383">Call 0315 2845383</a>
+      </div>
+    </div>
+    <div class="card" id="inlineForm"></div>
+  </div>
+</section>
+
+<footer class="in">
+  <div class="fgrid">
+    <div><a class="logo" href="#top"><svg viewBox="19.0 12.7 133.6 90.6" aria-hidden="true"><use href="#mark"/></svg><span>Buch Athletics</span></a></div>
+    <div><h4>Club</h4><p>Buch Commercial, Buch Executive Villas, Bosan Road, Multan</p></div>
+    <div><h4>Hours</h4><p>Monday to Saturday<br>7 AM – 12 AM</p></div>
+    <div><h4>Contact</h4><a href="tel:+923152845383">0315 2845383</a><a href="#" data-wa="Hi Buch Athletics.">WhatsApp</a><a href="https://www.facebook.com/buchathletics" target="_blank" rel="noopener">Facebook</a></div>
+  </div>
+  <div class="fbot"><span>© 2026 Buch Athletics</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-y" href="#" data-book>Book a visit</a>
+  <a class="ic" href="#" data-wa="Hi Buch Athletics, I want to know about membership." aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 0 1 7 12.5 8.2 8.2 0 0 1-11 2.8l-.4-.2-2.9.8.8-2.9-.2-.4A8.2 8.2 0 0 1 12 3.800zm-3.200 4c-.2 0-.5 0-.7.300-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2 3.200 5 4.400 2.500 1 3 .800 3.500.700.500 0 1.700-.700 2-1.400.200-.700.200-1.300.100-1.400l-.5-.300-1.800-.900c-.2-.1-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100-.3-.1-1.100-.4-2.100-1.300-.8-.7-1.300-1.600-1.500-1.800-.1-.3 0-.4.100-.5l.4-.5.300-.4v-.5l-.8-2c-.2-.5-.4-.4-.6-.4z"/></svg></a>
+  <a class="ic" href="tel:+923152845383" aria-label="Call"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></a>
+</div>
+
+<div class="modal" id="modal" aria-hidden="true" data-lenis-prevent><div class="card" role="dialog" aria-modal="true" aria-label="Book a visit" id="modalCard"><button class="x" id="modalX" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div id="modalForm"></div></div></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="19.0 12.7 133.6 90.6"><path fill="currentColor" fill-rule="evenodd" d="M50.80 102.50 L51.00 103.00 L51.60 103.30 L80.00 103.10 L80.50 102.30 L80.30 84.40 L79.50 83.90 L59.50 84.10Z M19.30 84.10 L19.00 84.70 L19.00 102.60 L19.60 103.30 L33.60 103.30 L34.30 103.00 L37.70 96.90 L40.00 91.80 L43.70 84.80 L43.60 84.20 L43.10 83.90Z M80.30 49.10 L79.70 49.10 L79.20 49.60 L72.90 61.10 L70.50 64.90 L70.60 65.80 L79.50 66.00 L80.30 65.50Z M19.00 65.30 L19.70 66.00 L53.50 65.90 L54.80 64.10 L59.10 55.10 L61.90 50.00 L62.10 48.70 L61.60 48.30 L19.60 48.30 L19.00 49.20Z M97.30 12.80 L96.70 13.40 L96.90 31.40 L97.50 31.80 L107.90 31.80 L110.80 32.90 L112.70 34.60 L114.00 36.50 L114.80 38.70 L114.90 41.30 L114.20 43.50 L113.10 45.30 L111.50 46.80 L110.00 47.70 L105.10 48.80 L97.60 48.50 L96.90 48.90 L96.80 65.10 L97.50 65.70 L110.00 65.60 L112.60 66.00 L114.90 67.10 L116.60 68.60 L118.00 70.70 L118.90 73.30 L119.00 76.30 L118.40 78.60 L117.00 81.00 L115.30 82.50 L113.50 83.40 L110.80 84.00 L98.00 83.90 L97.20 84.40 L97.20 102.70 L98.00 103.30 L121.90 102.80 L130.30 101.70 L134.20 100.60 L138.40 98.90 L141.80 96.90 L144.90 94.60 L148.70 90.60 L150.70 87.40 L151.50 85.40 L152.50 80.40 L152.50 76.30 L151.60 71.30 L149.70 66.70 L147.50 63.50 L144.20 60.30 L140.90 58.20 L136.10 56.20 L132.20 55.00 L131.80 54.60 L132.00 54.00 L136.80 52.00 L140.60 49.70 L143.50 46.50 L144.90 44.20 L146.00 41.30 L146.90 36.80 L146.70 31.00 L146.00 28.20 L144.90 25.50 L142.70 22.20 L138.70 18.20 L134.70 15.80 L130.60 14.20 L125.50 13.10 L121.30 12.80Z M19.00 29.60 L19.80 30.50 L71.70 30.50 L72.80 29.70 L80.90 13.30 L80.10 12.70 L19.90 12.70 L19.00 13.50Z"/></symbol></svg>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+{
+const WA='923152845383';
+// Booking forms are saved in the Buch CRM. If that can't be reached, the form hands the request to WhatsApp instead.
+const LOCAL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+const ENDPOINT=LOCAL?'http://127.0.0.1:4399/api/public/enquiry':'https://buch.onethread.cloud/api/public/enquiry';
+const T0=Date.now();let lenis=null;
+const OFFER_END=new Date('2026-12-12T23:59:59+05:00').getTime();
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ARROW='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5"/></svg>';
+const offerLive=()=>Date.now()<OFFER_END;
+
+const SLIDES=[['h1','Combat','A member training on the heavy bag'],['h2','Coaching','A coach guiding a member through a pull-down'],['h3','Pool','The indoor pool'],['h4','Strength','The strength floor']];
+const SPACES=[['Gym floor','sp-gym','Machines, racks and free weights'],['Combat zone','sp-combat','Full-size ring, bags and mats'],['Pool','sp-pool','Indoor, for laps and lessons'],['Steam & sauna','sp-sauna','Recover after training'],['Cardio deck','sp-cardio','Treadmills by the windows'],['Padel','sp-padel','Outdoor courts'],['Futsal','sp-futsal','Floodlit turf'],['Squash','sp-squash','Glass-backed court'],['Barbell Lounge','sp-lounge','Shakes after your session']];
+const PROGS=[['Kickboxing & MMA','pr-kick','Adults','Pads, bags and ring work','Kickboxing & MMA'],['Personal training','pr-pt','One to one','One coach, your plan','Personal training'],['Ladies Strength Class','pr-ladies','Mon–Fri · 4:30–5:30 PM','Group strength for women','Ladies classes'],['Kids MMA','pr-kids','Kids','Discipline, fitness, confidence','Kids programs'],['Swimming','pr-swim','Lessons','Learn with a coach in the pool','Swimming'],['Futsal training','pr-futsal','Kids','Football drills on the turf','Kids programs']];
+const INTERESTS=['Gym membership','9th Anniversary Offer','Early Riser Offer','Personal training','Kickboxing & MMA','Ladies classes','Kids programs','Swimming','Padel & courts'].filter(i=>i!=='9th Anniversary Offer'||offerLive());
+const FAQ=[
+ ['Can I visit before I join?','Yes. Book a visit and our team will show you around the club and answer your questions.'],
+ ['What are the opening hours?','Monday to Saturday, 7 AM to 12 AM.'],
+ ['How much is membership?','It depends on the plan. The Early Riser Offer is PKR 14,000 a month for morning access'+(offerLive()?', and the 9th Anniversary Offer gives you 12 months for the price of 8':'')+'. <a href="#" data-book="Gym membership">Ask for the full price list</a>.'],
+ ['Is there training for women?','Yes. The Ladies Strength Class runs Monday to Friday, 4:30 to 5:30 PM, and there are self-defense classes for women.'],
+ ['Do you have programs for kids?','Yes, including Kids MMA and futsal training.'],
+ ['Where is the club?','Buch Commercial, Buch Executive Villas, Bosan Road, Multan. <a href="https://www.google.com/maps/search/?api=1&query=30.282749,71.494486" target="_blank" rel="noopener">Open in Google Maps</a>.']
+];
+
+/* ---------- render ---------- */
+$('#slides').innerHTML=SLIDES.map((s,i)=>`<div class="slide${i?'':' on'}"><picture><source media="(max-width:699px)" ${i?'data-':''}srcset="assets/v3/${s[0]}m.webp"><img ${i?'data-':''}src="assets/v3/${s[0]}.webp" alt="${s[2]}"${i?'':' fetchpriority="high"'}></picture></div>`).join('');
+$('#sidx').innerHTML=SLIDES.map((s,i)=>`<button class="${i?'':'on'}" data-i="${i}"><span class="num">0${i+1}</span><span>${s[1]}</span><i></i></button>`).join('');
+$('#track').innerHTML=SPACES.map((s,i)=>`<article class="space"><div class="ph"><img src="assets/v3/${s[1]}.webp" alt="${esc(s[0])}" loading="lazy"></div><div class="meta"><h3 class="h3">${esc(s[0])}</h3><small>${String(i+1).padStart(2,'0')} / 09</small></div><p>${s[2]}</p></article>`).join('');
+$('#progs').innerHTML=PROGS.map(p=>`<button class="prog" data-book="${esc(p[4])}" data-a><img src="assets/v3/${p[1]}.webp" alt="${esc(p[0])}" loading="lazy"><span class="top">${p[2]}</span><span class="bot"><span><span class="h3" style="display:block">${esc(p[0])}</span><p>${p[3]}</p></span><span class="go">${ARROW}</span></span></button>`).join('');
+const faces=Array.from({length:12},(_,i)=>`<figure><img src="assets/v3/c${String(i+1).padStart(2,'0')}.webp" alt="Buch Athletics coach" loading="lazy"></figure>`).join('');
+$('#marq').innerHTML=faces+faces;
+$('#qa').innerHTML=FAQ.map((q,i)=>`<details${i?'':' open'}><summary>${q[0]}<i></i></summary><p>${q[1]}</p></details>`).join('');
+$('#dock select').innerHTML=INTERESTS.map(i=>`<option>${esc(i)}</option>`).join('');
+
+/* ---------- hero slides ---------- */
+let cur=0,timer;
+const slides=$$('.slide'),idx=$$('#sidx button');
+function load(i){const s=slides[i];s.querySelectorAll('[data-srcset]').forEach(e=>{e.srcset=e.dataset.srcset;e.removeAttribute('data-srcset')});s.querySelectorAll('[data-src]').forEach(e=>{e.src=e.dataset.src;e.removeAttribute('data-src')});}
+function go(i){cur=(i+slides.length)%slides.length;load(cur);load((cur+1)%slides.length);slides.forEach((s,j)=>s.classList.toggle('on',j===cur));idx.forEach((b,j)=>b.classList.toggle('on',j===cur));clearTimeout(timer);timer=setTimeout(()=>go(cur+1),6500);}
+idx.forEach((b,i)=>b.addEventListener('click',()=>go(i)));
+addEventListener('load',()=>{load(1);timer=setTimeout(()=>go(1),6500)});
+
+/* ---------- offer countdown ---------- */
+function tick(){const left=OFFER_END-Date.now();
+  if(left<=0){$('#obar')&&$('#obar').remove();document.documentElement.style.setProperty('--bar','0px');const a=$('#anniv');if(a){a.remove();$('#plans').classList.add('solo')}return false}
+  const d=Math.floor(left/864e5),h=Math.floor(left%864e5/36e5),m=Math.floor(left%36e5/6e4),s=Math.floor(left%6e4/1e3),p=n=>String(n).padStart(2,'0');
+  $$('[data-cd]').forEach(e=>e.textContent=`${d}d ${p(h)}h ${p(m)}m ${p(s)}s`);return true}
+if(tick()){const cdTimer=setInterval(()=>{if(!tick())clearInterval(cdTimer)},1000)}
+
+/* ---------- hours ---------- */
+const now=new Date(Date.now()+new Date().getTimezoneOffset()*6e4+5*36e5),day=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+$('#hours').innerHTML=[['Monday',1],['Tuesday',2],['Wednesday',3],['Thursday',4],['Friday',5],['Saturday',6],['Sunday',0]].map(h=>`<div class="${h[1]===day?'today':''}"><span>${h[0]}${h[1]===day?' · today':''}</span><span>${h[1]?'7:00 AM – 12:00 AM':'Closed'}</span></div>`).join('');
+const isOpen=day!==0&&mins>=420;$('#open i').classList.toggle('on',isOpen);
+$('#open span').textContent=isOpen?'Open now · closes at midnight':(day===0?'Closed today · opens Monday at 7 AM':'Closed now · opens at 7 AM');
+
+/* ---------- booking form ---------- */
+const validPhone=v=>/^(92|0)?3\d{9}$/.test(v.replace(/\D/g,''));
+const validEmail=v=>!v||/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v);
+const qs=new URLSearchParams(location.search);
+const track=()=>({page:location.pathname.slice(0,200),referrer:(document.referrer||'').slice(0,200),utm_source:qs.get('utm_source')||'',utm_medium:qs.get('utm_medium')||'',utm_campaign:qs.get('utm_campaign')||''});
+function waLink(d){const L=['Hi Buch Athletics, I would like to book a visit.','','Name: '+d.name,'Phone: '+d.phone,'Interested in: '+d.interest];
+  for(const [k,l] of [['memberType','Member'],['start','Start'],['goal','Goal'],['visitDay','Visit'],['time','Best time to call'],['message','Note']])if(d[k])L.push(l+': '+d[k]);
+  return 'https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n'))}
+async function send(d){
+  try{const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),9000);
+    const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...d,...track(),took:Date.now()-T0}),signal:ctl.signal});clearTimeout(to);
+    if(r.ok)return {mode:'sent'};
+    if(r.status===400){const j=await r.json().catch(()=>({}));return {mode:'invalid',error:j.error||'Please check your details.'}}
+  }catch(e){}
+  return {mode:'whatsapp'}}
+const TICK='<div class="tick"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5 9-10"/></svg></div>';
+function doneHTML(d,mode){const first=esc(d.name.split(' ')[0]);return mode==='sent'
+  ?`<div class="done">${TICK}<h3>Thanks, ${first}. We have your request.</h3><p class="sub">Our team will call you on ${esc(d.phone)}${d.time?' in the '+d.time.toLowerCase():''}.</p><div class="factions" style="justify-content:flex-start"><a class="btn btn-g" target="_blank" rel="noopener" href="${waLink(d)}">Message us on WhatsApp too ${ARROW}</a></div><p class="fine">Or call us on <a href="tel:+923152845383" style="color:var(--fg)">0315 2845383</a>.</p></div>`
+  :`<div class="done">${TICK}<h3>One last step, ${first}.</h3><p class="sub">Your request is ready. Send it to our team on WhatsApp and we will reply with a time.</p><div class="factions" style="justify-content:flex-start"><a class="btn btn-y" target="_blank" rel="noopener" href="${waLink(d)}">Send on WhatsApp ${ARROW}</a></div><p class="fine">Prefer a call? Ring us on <a href="tel:+923152845383" style="color:var(--fg)">0315 2845383</a>.</p></div>`}
+const chips=(k,opts,val)=>`<div class="chips" data-k="${k}">${opts.map(o=>`<button type="button" aria-pressed="${o===val}">${esc(o)}</button>`).join('')}</div>`;
+function mountForm(host,preset){
+  const st={step:1,interest:preset&&INTERESTS.includes(preset)?preset:'Gym membership',memberType:'New member',start:'',goal:'',time:'Evening',visitDay:'',name:'',phone:'',email:'',message:'',company:''};
+  const label=['','A good start','Halfway there','Last step'];
+  const render=(err)=>{
+    const body=st.step===1?`<p class="fq">What are you interested in?</p>${chips('interest',INTERESTS,st.interest)}
+        <div class="factions"><span></span><button type="button" class="btn btn-w" data-next>Continue ${ARROW}</button></div>`
+      :st.step===2?`<p class="fq">Are you a member already?</p>${chips('memberType',['New member','Existing member'],st.memberType)}
+        <p class="fq">When do you want to start?</p>${chips('start',['This week','This month','Just exploring'],st.start)}
+        <p class="fq">What is your main goal?<i>Optional</i></p>${chips('goal',['Build strength','Lose weight','General fitness','Learn a sport','Recover and relax'],st.goal)}
+        <div class="factions"><button type="button" class="back" data-back>← Back</button><button type="button" class="btn btn-w" data-next>Continue ${ARROW}</button></div>`
+      :`<form novalidate><div class="frow"><label class="f"><span>Name</span><input name="name" autocomplete="name" placeholder="Your name" value="${esc(st.name)}"><em>Please enter your name</em></label><label class="f"><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="03XX XXXXXXX" value="${esc(st.phone)}"><em>Enter a valid mobile number</em></label></div>
+        <div class="frow" style="grid-template-columns:1fr"><label class="f"><span>Email<i>Optional</i></span><input name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" value="${esc(st.email)}"><em>Please check your email address</em></label></div>
+        <p class="fq">When would you like to visit?</p>${chips('visitDay',['Today','Tomorrow','This weekend','Not sure yet'],st.visitDay)}
+        <p class="fq">Best time to call you?</p>${chips('time',['Morning','Afternoon','Evening'],st.time)}
+        <label class="f" style="margin-top:22px"><span>Anything we should know?<i>Optional</i></span><textarea name="message" maxlength="600" placeholder="A question, an injury, timings that suit you…">${esc(st.message)}</textarea></label>
+        <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+        ${err?`<p class="ferr">${esc(err)}</p>`:''}
+        <div class="factions"><button type="button" class="back" data-back>← Back</button><button class="btn btn-y" type="submit">Request my visit ${ARROW}</button></div>
+        <p class="fine">We only use your details to arrange your visit.</p></form>`;
+    host.innerHTML=`<h3>Book a visit</h3><p class="sub">Three short steps. We call you back the same day.</p>
+      <div class="prog-bar"><span>Step ${st.step} of 3</span><span class="bar"><i style="transform:scaleX(${st.step/3})"></i></span><span>${label[st.step]}</span></div>${body}`;
+    host.querySelectorAll('.chips').forEach(c=>c.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const on=b.getAttribute('aria-pressed')==='true',opt=['goal','start','visitDay'].includes(c.dataset.k);
+      st[c.dataset.k]=on&&opt?'':b.textContent;c.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.textContent===st[c.dataset.k]))}));
+    const keep=()=>{const f=host.querySelector('form');if(f){for(const k of ['name','phone','email','message','company'])st[k]=f[k].value}};
+    const nx=host.querySelector('[data-next]');if(nx)nx.onclick=()=>{st.step++;render();const f=host.querySelector('input');if(f&&st.step===3)f.focus({preventScroll:true})};
+    const bk=host.querySelector('[data-back]');if(bk)bk.onclick=()=>{keep();st.step--;render()};
+    const fm=host.querySelector('form');if(fm)fm.addEventListener('submit',async e=>{e.preventDefault();keep();
+      const okN=st.name.trim().length>1,okP=validPhone(st.phone),okE=validEmail(st.email.trim());
+      fm.name.closest('.f').classList.toggle('err',!okN);fm.phone.closest('.f').classList.toggle('err',!okP);fm.email.closest('.f').classList.toggle('err',!okE);
+      if(!okN||!okP||!okE)return;
+      const d={form:'full',name:st.name.trim(),phone:st.phone.trim(),email:st.email.trim(),interest:st.interest,memberType:st.memberType,start:st.start,goal:st.goal,visitDay:st.visitDay,time:st.time,message:st.message.trim(),company:st.company};
+      const btn=fm.querySelector('[type=submit]');btn.disabled=true;btn.style.opacity=.6;const r=await send(d);
+      if(r.mode==='invalid')return render(r.error);
+      host.innerHTML=doneHTML(d,r.mode)});
+  };render()}
+mountForm($('#inlineForm'));
+const modal=$('#modal');
+function showModal(){modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lenis&&lenis.stop()}
+function openModal(preset){mountForm($('#modalForm'),preset);showModal()}
+function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';lenis&&lenis.start()}
+$('#modalX').onclick=closeModal;modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-book]');if(!b)return;e.preventDefault();closeMenu();openModal(b.dataset.book||'')});
+// hero dock (three fields)
+$('#dock').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,okN=f.name.value.trim().length>1,okP=validPhone(f.phone.value);
+  f.name.closest('.f').classList.toggle('err',!okN);f.phone.closest('.f').classList.toggle('err',!okP);if(!okN||!okP)return;
+  const d={form:'quick',name:f.name.value.trim(),phone:f.phone.value.trim(),interest:f.interest.value};const r=await send(d);
+  $('#modalForm').innerHTML=doneHTML(d,r.mode==='invalid'?'whatsapp':r.mode);showModal();if(r.mode==='sent')f.reset()});
+$$('[data-wa]').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+
+/* ---------- nav + menu ---------- */
+const nav=$('#nav'),menu=$('#menu');
+const mbar=$('.mbar');const onScroll=()=>{nav.classList.toggle('solid',scrollY>innerHeight*.55);mbar.classList.toggle('show',scrollY>innerHeight*.5)};addEventListener('scroll',onScroll,{passive:true});onScroll();
+function closeMenu(){menu.classList.remove('open');menu.setAttribute('aria-hidden','true')}
+$('#burger').onclick=()=>{menu.classList.add('open');menu.setAttribute('aria-hidden','false')};$('#menuX').onclick=closeMenu;
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+
+/* ---------- motion ---------- */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]static\b/.test(location.search);if(/[?&]static\b/.test(location.search)){const st=document.createElement('style');st.textContent='.hero{height:860px!important}.nav{position:absolute!important;left:0;right:0}';document.head.append(st)}
+if(window.gsap&&window.ScrollTrigger&&!reduce){
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!/[?&]static\b/.test(location.search)){
+    lenis=new Lenis({lerp:.11,anchors:{offset:-70}});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+  gsap.from('.hero [data-a]',{y:28,opacity:0,duration:1.1,ease:'power3.out',stagger:.09,delay:.15});
+  gsap.from('#dock',{yPercent:100,duration:1,ease:'power3.out',delay:.7});
+  $$('section:not(.hero) [data-a]').forEach(el=>gsap.from(el,{y:36,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+  gsap.from('.teamimg',{clipPath:'inset(10% 6% 10% 6%)',ease:'none',scrollTrigger:{trigger:'.teamimg',start:'top 92%',end:'top 35%',scrub:true}});
+  gsap.fromTo('#teamImg',{scale:1.18},{scale:1,ease:'none',scrollTrigger:{trigger:'.teamimg',start:'top 92%',end:'bottom top',scrub:true}});
+  ScrollTrigger.matchMedia({'(min-width:1081px)':()=>{
+    const native=$('#native'),track=$('#track');native.style.overflow='visible';$('#hint').textContent='Keep scrolling →';
+    const dist=()=>track.scrollWidth-innerWidth;
+    const tw=gsap.to(track,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#spaces .pin',start:'top 76px',end:()=>'+='+dist(),pin:true,scrub:.6,invalidateOnRefresh:true,anticipatePin:1}});
+    return ()=>{tw.scrollTrigger&&tw.scrollTrigger.kill();tw.kill();gsap.set(track,{clearProps:'all'});native.style.overflow=''}}});
+}
+}
+</script>
+</body>
+</html>
