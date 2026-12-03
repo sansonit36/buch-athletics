@@ -133,6 +133,15 @@ button{background:none;border:0;cursor:pointer}
 .spaces .native::-webkit-scrollbar{display:none}
 .spaces .native .space{scroll-snap-align:start}
 .spaces .pad{height:clamp(96px,11vw,170px)}
+/* desktop: the gallery is pinned to the screen, so the photos are sized from the window height and the names always fit */
+@media (min-width:1081px){
+  .spaces{--sh:clamp(200px,calc(100svh - 322px),640px)}
+  .spaces .sec-top{margin-bottom:clamp(20px,3.4vh,48px)}
+  .spaces .h2{font-size:clamp(30px,min(4.4vw,7.6vh),68px)}
+  .space{flex:0 0 calc(var(--sh)*.8)}
+  .space .ph{aspect-ratio:auto;height:var(--sh)}
+  .space .meta{margin-top:14px}
+}
 
 /* first visit */
 .fv{display:grid;grid-template-columns:.82fr 1fr;gap:clamp(28px,7vw,120px);align-items:center}
